@@ -1,0 +1,75 @@
+{
+    "sentences": [
+        {
+            "original_english": "The quick brown fox jumps over the lazy dog near the river.",
+            "french_translation": "Le renard brun rapide saute sur le chien paresseux près de la rivière.",
+            "hebrew_translation": "השועל החום המהיר קופץ על הכלב העצל ליד הנהר.",
+            "final_english": "The swift brown fox jumps on the lazy dog by the river.",
+            "cosine_distance": 0.08861881494522095
+        },
+        {
+            "original_english": "Technology has revolutionized the way we communicate with each other across the globe.",
+            "french_translation": "La technologie a révolutionné la façon dont nous communiquons les uns avec les autres à travers le monde.",
+            "hebrew_translation": "הטכנולוגיה שינתה את האופן שבו אנו מתקשרים זה עם זה ברחבי העולם.",
+            "final_english": "Technology has changed the way we communicate with each other around the world.",
+            "cosine_distance": 0.0754285454750061
+        },
+        {
+            "original_english": "Despite the heavy rain, the dedicated team continued their work on the project.",
+            "french_translation": "Malgré la pluie battante, l'équipe dévouée a continué son travail sur le chantier.",
+            "hebrew_translation": "למרות הגשם הרסני, הצוות המוקדש המשיך בעבודה על הבניין.",
+            "final_english": "Despite the devastating rain, the sanctuary team continued to work on the building.",
+            "cosine_distance": 0.29954588413238525
+        },
+        {
+            "original_english": "Artificial intelligence is rapidly changing various industries, from healthcare to finance.",
+            "french_translation": "L'intelligence artificielle est en train de changer rapidement divers secteurs, de la santé à la finance.",
+            "hebrew_translation": "בינה מלאכותית משנה במהירות מגוון של תחומים, החל בריאות ועד פיננסים.",
+            "final_english": "AI is rapidly changing a variety of fields, from health to finance.",
+            "cosine_distance": 0.12399601936340332
+        },
+        {
+            "original_english": "The old library at the end of the street is a treasure trove of knowledge.",
+            "french_translation": "La vieille bibliothèque au bout de la rue est un trésor de connaissances.",
+            "hebrew_translation": "הספרייה הישנה בקצה הרחוב היא אוצר של ידע.",
+            "final_english": "The old library down the street is a treasure trove of knowledge.",
+            "cosine_distance": 0.04599112272262573
+        },
+        {
+            "original_english": "She baked a delicious chocolate cake for her best friend's surprise birthday party.",
+            "french_translation": "Elle a fait un délicieux gâteau au chocolat pour la fête surprise d'anniversaire de sa meilleure amie.",
+            "hebrew_translation": "היא הכינה עוגת שוקולד טעימה למסיבת יום ההולדת הפתאומית של החברה הכי טובה שלה.",
+            "final_english": "She made a delicious chocolate cake for her best friend's surprise birthday party.",
+            "cosine_distance": 0.034954965114593506
+        },
+        {
+            "original_english": "Many people enjoy hiking in the mountains to escape the busy city life.",
+            "french_translation": "Beaucoup de gens aiment faire de la randonnée dans les montagnes pour échapper à la vie trépidante de la ville.",
+            "hebrew_translation": "אנשים רבים אוהבים לטייל בהרים כדי להימלט מהחיי העירייה העמוסים.",
+            "final_english": "Many people like to hike in the mountains to escape the busy city life.",
+            "cosine_distance": 0.03958451747894287
+        },
+        {
+            "original_english": "Learning a new language can be a challenging but very rewarding experience.",
+            "french_translation": "Apprendre une nouvelle langue peut être une expérience difficile, mais très enrichissante.",
+            "hebrew_translation": "לימוד שפה חדשה יכול להיות ניסיון קשה, אך גם מאוד מפרנס.",
+            "final_english": "Learning a new language can be a difficult experience, but it can also be very rewarding.",
+            "cosine_distance": 0.04264819622039795
+        },
+        {
+            "original_english": "The solar system consists of the sun, eight planets, and countless other celestial bodies.",
+            "french_translation": "Le système solaire est composé du soleil, de huit planètes et d'innombrables autres corps célestes.",
+            "hebrew_translation": "מערכת השמש מורכבת מהשמש, שמונה כוכבי הלכת ומספרים לא סופיים של גופים שמימיים.",
+            "final_english": "The solar system is made up of the sun, eight planets and an infinite number of celestial bodies.",
+            "cosine_distance": 0.10105264186859131
+        },
+        {
+            "original_english": "He carefully assembled the intricate model ship with patience and incredible precision.",
+            "french_translation": "Il a soigneusement assemblé le modèle complexe de navire avec patience et une précision incroyable.",
+            "hebrew_translation": "הוא הרכיב את הדגם המורכב של הספינה בזהירות, בסבלנות ובהגינות מדהימה.",
+            "final_english": "He assembled the intricate model of the ship with care, patience and incredible fairness.",
+            "cosine_distance": 0.1592625379562378
+        }
+    ],
+    "average_error": 0.10110832452774048
+}
